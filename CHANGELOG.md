@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.3 - Candidate
+## 0.1.3 - 2026-12-30
 
 - Preserve cost units and explicit LLM opt-out, and reject non-finite values.
 - Restore compatibility with the patched MCP 1.x SDK (`mcp>=1.30.0,<2`).
