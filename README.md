@@ -26,7 +26,7 @@
 <p align="center"><code>mcp-name: io.github.davidmosiah/google-ads-intent-mcp</code></p>
 
 > ⭐ **If this agent-first tool helps your workflow, please star the repo.** Stars make this tooling easier for other builders to discover and help Delx keep shipping open infrastructure.<br>
-> 🧱 Part of the [Delx agent stack](https://github.com/davidmosiah) &mdash; 15 open-source MCP servers across **body, reach and coordination**.
+> 🧱 Part of the [Delx agent stack](https://github.com/davidmosiah) · tools for wellness, publishing and agent infrastructure.
 
 ---
 
@@ -49,6 +49,10 @@ Google Ads cleanup is risky when agents act directly on accounts. This package m
 - draft negative-keyword plans without applying them
 - expose `manifest`, `connection_status` and `privacy_audit` before action tools
 - keep live mutation out of v0.1
+
+## Explore the MCP tools
+
+Review the search term analysis and negative keyword tools on [Glama](https://glama.ai/mcp/servers/davidmosiah/google-ads-intent-mcp) or [PulseMCP](https://www.pulsemcp.com/servers/davidmosiah-google-ads-intent). Use synthetic terms when trying the analyzer.
 
 ## Install
 
